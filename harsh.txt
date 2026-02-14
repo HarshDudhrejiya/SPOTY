@@ -1,0 +1,10 @@
+<div class="music-card">
+  <img src="images/cover.jpg" class="cover" alt="48 Rhymes">
+ <button class="play-btn" id="playBtn">
+    <img src="photo/play.png" alt="Play">
+  </button> 
+  <h2>48 <span>Rhymes</span></h2>
+  <p>Karan Aujla, Manna Music</p>
+
+  <audio id="song" src="audio/48rhymes.mp3"></audio>
+</div>
