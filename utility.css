@@ -34,17 +34,18 @@
       
 }
 .bg {
-    background-color: black;
-    color: white;
+    background-color: #0b0f14;
+    color: #e7edf3;
 }
 .invert{
     filter: invert(1);
 }
 .bg-grey{
-    background-color: #121212;
+    background-color: #12161c;
+    border: 1px solid rgba(255, 255, 255, 0.05);
 }
 .rounded{
-    border-radius: 3.5px;
+    border-radius: 12px;
 }
 .m-1{
     margin: 10px;
@@ -72,9 +73,9 @@
         gap: 10px;
         filter: invert(1);
         margin: 14px;
-        border-radius: 17px;
-        padding: 2px;
-        width: 87px;
+        border-radius: 999px;
+        padding: 4px 8px;
+        width: 100px;
 }
 .button img{
     height: 22px;

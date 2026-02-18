@@ -1,11 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap");
+
+:root {
+  --bg: #0b0f14;
+  --panel: #12161c;
+  --panel-2: #171c23;
+  --text: #e7edf3;
+  --muted: #9aa4b2;
+  --accent: #20d49a;
+  --accent-2: #15b18f;
+  --shadow: 0 10px 30px rgba(2, 8, 20, 0.45);
+}
+
 * {
   margin: 0;
   padding: 0;
-  font-family: 'Circular', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: "Plus Jakarta Sans", "Segoe UI", Tahoma, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 10% -20%, #1b2a3b 0%, transparent 60%),
+              radial-gradient(1000px 700px at 90% 0%, #0f2b24 0%, transparent 55%),
+              var(--bg);
+  color: var(--text);
+}
+
+.containar {
+  gap: 14px;
+  padding: 14px;
 }
 
 .box1 {
-  width: 25vw;
+  width: 24vw;
+  min-width: 260px;
 }
 
 .box2 {
@@ -14,15 +41,20 @@
   position: relative;
   height: 95vh;
   overflow-y: auto;
+  background: linear-gradient(180deg, rgba(23, 28, 35, 0.95) 0%, rgba(14, 18, 24, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: var(--shadow);
 }
 
 .box3 {
   height: 400px;
   width: 317px;
   margin: 11px;
-  padding: 10px;
-  background-color: #222121;
+  padding: 14px;
+  background: linear-gradient(180deg, #1b2028 0%, #141922 100%);
   position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: var(--shadow);
 }
 
 .box3 h2 {
@@ -37,14 +69,14 @@
   position: absolute;
   bottom: 0;
   width: 316px;
-  background-color: #51504e;
+  background-color: #1f2731;
   height: 21px;
   justify-content: center;
   display: flex;
   gap: 15px;
   padding: 12px 0px;
   margin: 11px 0px;
-  border-radius: 10px;
+  border-radius: 12px;
 }
 
 .playbar img {
@@ -55,14 +87,13 @@
 .playbar button {
   height: 25px;
   width: 25px;
-  background-color: #51504e;
+  background-color: transparent;
   border: none;
   cursor: pointer;
 }
 
 .playbar button:hover {
-  background-color: #333;
-  transform: scale(1.05);
+  transform: scale(1.08);
 }
 
 .playbar:hover img {
@@ -74,15 +105,16 @@
   gap: 10px;
   font-size: 8px;
   margin: 10px;
+  flex-wrap: wrap;
 }
 
 .footer a {
-  color: #7c7c7c;
+  color: var(--muted);
   text-decoration: none;
 }
 
 .Cookies a {
-  color: white;
+  color: var(--text);
   font-size: 14px;
   margin: 10px;
 }
@@ -90,11 +122,13 @@
 .header {
   display: flex;
   justify-content: space-between;
-  background-color: #222121;
-  border-radius: 5px;
+  background: rgba(18, 22, 28, 0.8);
+  border-radius: 12px;
   top: 0;
   z-index: 10;
   padding: 13px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: var(--shadow);
 }
 
 .header .nav {
@@ -105,17 +139,19 @@
   padding: 10px;
 }
 .but button {
-  border-radius: 9px;
-  height: 33px;
-  width: 74px;
+  border-radius: 999px;
+  height: 36px;
+  width: 84px;
   cursor: pointer;
-  color: white;
-  background: #424141;
+  color: var(--text);
+  background: #1d232c;
   font-weight: bold;
   border: none;
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 .but button:hover {
-  transform: translateY(-5px) scale(1.1);/* Moves the button slightly up */
+  transform: translateY(-2px) scale(1.03);
+  background: #242c36;
 }
 .nav img {
   height: 22px;
@@ -182,10 +218,12 @@
 .search-input {
   width: 100%;
   padding: 10px 15px 10px 40px;
-  border: 1px solid #ddd;
-  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
   font-size: 16px;
   outline: none;
+  background: #0f1319;
+  color: var(--text);
 }
 
 .search-icon {
@@ -193,13 +231,13 @@
   left: 15px;
   top: 50%;
   transform: translateY(-50%);
-  color: black;
+  color: var(--muted);
 }
 
 .cardcontainar {
   display: flex;
   flex-direction: row;
-  gap: 58px;
+  gap: 26px;
   flex-wrap: wrap;
   overflow-y: scroll;
   max-height: 67vh;
@@ -209,13 +247,20 @@
 /* Card Style */
 .card {
   width: 170px;
-  padding: 13px;
-  border-radius: 5px;
-  background-color: #222121;
+  padding: 14px;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #1a2028 0%, #131922 100%);
   position: relative;
-  color: white;
+  color: var(--text);
   font-family: sans-serif;
   text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
 }
 
 /* All card elements spacing */
@@ -227,19 +272,19 @@
 .card img {
   width: 100%;
   object-fit: contain;
-  border-radius: 5px;
+  border-radius: 10px;
 }
 
 /* Song Title */
 .card h2 {
-  font-size: 18px;
+  font-size: 16px;
   margin: 0;
 }
 
 /* Song Details */
 .card p {
-  font-size: 15px;
-  color: #ccc;
+  font-size: 13px;
+  color: var(--muted);
   margin: 0;
 }
 
@@ -251,8 +296,30 @@
   top: 149px;
   right: 20px;
   cursor: pointer;
+  background: radial-gradient(circle at 30% 30%, #20d49a, #129172);
+  border-radius: 50%;
+  padding: 5px;
+  box-shadow: 0 8px 18px rgba(16, 162, 120, 0.45);
 }
 
 .play img {
   width: 100%;
+}
+
+@media (max-width: 980px) {
+  .containar {
+    flex-direction: column;
+  }
+
+  .box1 {
+    width: 100%;
+  }
+
+  .box2 {
+    height: auto;
+  }
+
+  .cardcontainar {
+    max-height: none;
+  }
 }
