@@ -22,13 +22,13 @@
         </ul>
       </div>
 
-      <div class="librery bg-grey rounded m-1" style="height: 574px;">
+      <div class="librery bg-grey rounded m-1">
         <div class="librarybar">
           <img src="photo/library.png" alt="library">library
           <p class="plas">&plus;</p>
         </div>
         <div class="box3 rounded m-1">
-          <h2>Creat your first Playlist</h2>
+          <h2>Create your first Playlist</h2>
           <p>It's easy, We'll help You</p>
 
           <div class="playbar">
@@ -76,7 +76,7 @@
         </div>
       </div>
       <div class="spotifyPlaylist">
-        <h2 style="margin: 10px;">spotify playlist</h2>
+        <h2 style="margin: 10px;">Spotify Playlists</h2>
         <div class="cardcontainar">
           <div class="card">
             <div class="play playBtn"><img src="photo/play.png" alt="Play"></div>
@@ -163,6 +163,31 @@
             <audio class="song" src="audio/ashiki2.mp3"></audio>
           </div>
         </div>
+      </div>
+
+      <div class="now-playing" id="nowPlaying">
+        <div class="np-left">
+          <img id="npCover" src="photo/happy.png" alt="Now playing cover">
+          <div class="np-meta">
+            <div class="np-title" id="npTitle">Select a song</div>
+            <div class="np-artist" id="npArtist">Tap play to start listening</div>
+          </div>
+        </div>
+        <div class="np-center">
+          <div class="np-controls">
+            <button class="np-btn" id="npPrev" aria-label="Previous">&lt;</button>
+            <button class="np-btn np-main" id="npToggle" aria-label="Play/Pause">&gt;</button>
+            <button class="np-btn" id="npNext" aria-label="Next">&gt;</button>
+          </div>
+          <div class="np-progress">
+            <span id="npCurrent">0:00</span>
+            <input id="npSeek" type="range" min="0" max="100" value="0" step="0.1">
+            <span id="npDuration">0:00</span>
+          </div>
+        </div>
+        <div class="np-right">
+          <span class="np-label">Vol</span>
+          <input id="npVolume" type="range" min="0" max="1" step="0.01" value="0.7">
         </div>
       </div>
 
